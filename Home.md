@@ -25,7 +25,10 @@ This game consists of labyrinthine levels with enemies around , and parts of the
 > **GitHub Name**: _helenablanco_
 
 
+# INDEX
+***
 
 
 
+# REFERENCES
 ***
