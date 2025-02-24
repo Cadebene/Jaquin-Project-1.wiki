@@ -18,7 +18,7 @@ This game consists of labyrinthine levels with enemies around , and parts of the
 ***
 **Managment & Code**: _Biel Cadenas Benedicto_
 
-> **GitHub Name**: _Cadebene_
+> **GitHub Name**: _[Cadebene](https://github.com/Cadebene)_
 
 **Art/Design & QA**: _Helena Blanco Palacio_
 
