@@ -22,7 +22,7 @@ This game consists of labyrinthine levels with enemies around , and parts of the
 
 **Art/Design & QA**: _Helena Blanco Palacio_
 
-> **GitHub Name**: _helenablanco_
+> **GitHub Name**: _[helenablanco](https://github.com/helenablanco)_
 
 
 # INDEX
