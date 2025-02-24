@@ -29,6 +29,7 @@ This game consists of labyrinthine levels with enemies around , and parts of the
 ***
 * [General Analysis](https://github.com/Cadebene/Jaquin-Project-1/wiki/General-Analysis)
 * [Design](https://github.com/Cadebene/Jaquin-Project-1/wiki/Design)
+* [UI](https://github.com/Cadebene/Jaquin-Project-1/wiki/UI)
 * 
 
 
