@@ -13,6 +13,12 @@ _Level 1-4 Super BomberMan_
 
 # HISTORY
 
+![hola](https://tiredoldhack.com/wp-content/uploads/2017/02/01-bomberman.png?w=300)
+
 The first Bomberman (or Bakudan Otoko, as it was originally known in Japan) was a basic-looking maze game released on a small scale for Japanese home computers. In Europe arrived as Eric And The Floaters. 
 
-There have been 80 BomberMan's official games and many other copys in almos 25 years. In 1984, Hudson Soft, developed a "3D" BomberMan game, but it was not too popular so they decided to keep it in Japan so Europeans never tried.
+There have been 80 BomberMan's official games and many other copies in almost 25 years. In 1984, Hudson Soft, a Japanese software developer and publisher, developed a "3D" BomberMan game, but it was not too popular so they decided to keep it in Japan so Europeans never tried.
+
+
+
+![](https://tiredoldhack.com/wp-content/uploads/2017/02/02-3d-bomberman.png?w=760)
