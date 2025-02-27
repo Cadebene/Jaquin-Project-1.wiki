@@ -1,9 +1,9 @@
 
-# GAME TITLE
+# GAME TITLE 
 ***
 ![](https://pbs.twimg.com/profile_images/1541775983119704064/E41CQFf1_400x400.png)
 
-BomberMan's Logo
+_BomberMan's Logo_
 
 
 # GAME DESCRIPTION
@@ -27,13 +27,15 @@ This game consists of labyrinthine levels with enemies around , and parts of the
 
 # INDEX
 ***
-* [General Analysis](https://github.com/Cadebene/Jaquin-Project-1/wiki/General-Analysis)
-* [Design](https://github.com/Cadebene/Jaquin-Project-1/wiki/Design)
-* [UI](https://github.com/Cadebene/Jaquin-Project-1/wiki/UI)
-* [Audio](https://github.com/Cadebene/Jaquin-Project-1/wiki/Audio)
-* [Art](https://github.com/Cadebene/Jaquin-Project-1/wiki/Art)
+1.  [General Analysis](https://github.com/Cadebene/Jaquin-Project-1/wiki/General-Analysis)
+2.  [Design](https://github.com/Cadebene/Jaquin-Project-1/wiki/Design)
+3. [UI](https://github.com/Cadebene/Jaquin-Project-1/wiki/UI)
+4. [Audio](https://github.com/Cadebene/Jaquin-Project-1/wiki/Audio)
+5. [Art](https://github.com/Cadebene/Jaquin-Project-1/wiki/Art)
 
 
 # REFERENCES
 ***
-[https://en.wikipedia.org/wiki/Bomberman](https://en.wikipedia.org/wiki/Bomberman)
+
+* [https://en.wikipedia.org/wiki/Bomberman](https://en.wikipedia.org/wiki/Bomberman)
+* [https://tiredoldhack.com/2017/02/26/the-complete-history-of-bomberman/](https://tiredoldhack.com/2017/02/26/the-complete-history-of-bomberman/)
