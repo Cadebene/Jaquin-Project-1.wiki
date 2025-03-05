@@ -11,6 +11,7 @@ _BomberMan's Logo_
 The game _BomberMan_ is a puzzle/strategy game born in 1983 and developed by Shinichi Nakamoto and Shigeki Fujiwara. It started in Japan as a PC video game and become famous really quick, so the last BomberMan's version came out available at the Nintendo Switch. 
 
 This game consists of labyrinthine levels with enemies around , and parts of the trails are blocked by walls or other blocking objects . The character has many bombs with him that can destroy the objects so we can pass through and also kill the enemies. Often, the walls contain power-ups or nerfs that make the game more interesting and break the continuity and monotony of the experience . Over the years , many versions have appeared, but the essence of the game remains the same.
+
 ![](https://media.tenor.com/cTv85Y6ghn4AAAAM/bomba-bomberman.gif)
 
 
