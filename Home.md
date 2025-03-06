@@ -41,3 +41,4 @@ This game consists of labyrinthine levels with enemies around , and parts of the
 * [https://en.wikipedia.org/wiki/Bomberman](https://en.wikipedia.org/wiki/Bomberman)
 * [https://tiredoldhack.com/2017/02/26/the-complete-history-of-bomberman/](https://tiredoldhack.com/2017/02/26/the-complete-history-of-bomberman/)
 * [https://www.gamespot.com/](https://www.gamespot.com/)
+* [https://bomberman.fandom.com/wiki/Main_Page](https://bomberman.fandom.com/wiki/Main_Page)
