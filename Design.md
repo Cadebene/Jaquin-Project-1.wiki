@@ -1,4 +1,4 @@
-# NARRATIVE STRUCTURE
+# Narrative Structure
 ***
 
 The Bomberman storyline stars Bomberman himself, a robot on a mission to defeat enemies and overcome obstacles. In the first game, from 1983, Bomberman must free his fellow Bombermen who have been kidnapped by the evil villain Black Bomber. And he does so in a maze-like setting. Using his bombs, Bomberman destroys the obstacles, the enemies he encounters and opens new paths to overcome the stages. As you progress through the game, the mazes become more complex and the enemies become stronger.
@@ -34,6 +34,11 @@ Characters:
 ## Level 4:
 
 * The fourth level of the original Bomberman features more complex mazes, narrower paths, and increased enemy numbers. It requires careful bomb placement and timing to manage the added difficulty, with more aggressive enemies and strategic challenges. This level pushes the player to think ahead and handle multiple threats at once.
+
+# Gameplay
+***
+
+
 
 
 
