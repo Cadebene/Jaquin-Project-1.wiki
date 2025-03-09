@@ -3,14 +3,14 @@
 
 The Bomberman storyline stars Bomberman himself, a robot on a mission to defeat enemies and overcome obstacles. In the first game, from 1983, Bomberman must free his fellow Bombermen who have been kidnapped by the evil villain Black Bomber. And he does so in a maze-like setting. Using his bombs, Bomberman destroys the obstacles, the enemies he encounters and opens new paths to overcome the stages. As you progress through the game, the mazes become more complex and the enemies become stronger.
 
-Characters:
+### Characters:
 
-| **NAMES** | **BASIC INFORMATION** |
-|--------------|--------------|
-| Bomberman | Although he doesn't have a very deep personality, he is often seen as a heroic and brave character who fights to rescue other Bombermen or to defeat a villain in various titles of the series. He places bombs to destroy obstacles and enemies. He is a classic video game character, created by the Japanese company Hudson Soft, and debuted in 1983.|
-| Ballom | This is a red, balloon-shaped enemy. It moves slowly and does not directly chase the player. It is one of the weakest and easiest enemies to defeat. |
-| Onil | This is blue in color and drop-shaped. Faster than Ballom, but follows a simple movement pattern. It is also easy to defeat with a bomb. |
-| Dahl | It has a design similar to a snail or slug. It moves slowly but changes direction more frequently. It poses a mild threat if one is not careful. |
+| **NAMES** | **BASIC INFORMATION** | **Image** |
+|--------------|--------------|--------------|
+| Bomberman | Although he doesn't have a very deep personality, he is often seen as a heroic and brave character who fights to rescue other Bombermen or to defeat a villain in various titles of the series. He places bombs to destroy obstacles and enemies. He is a classic video game character, created by the Japanese company Hudson Soft, and debuted in 1983.| ![](https://cdn.wikimg.net/en/strategywiki/images/2/27/Bomberman_White.png) |
+| Ballom | This is a red, balloon-shaped enemy. It moves slowly and does not directly chase the player. It is one of the weakest and easiest enemies to defeat. | ![](https://cdn.wikimg.net/en/strategywiki/images/thumb/6/61/Bomberman_Balloom.png/64px-Bomberman_Balloom.png) |
+| Oneal | This is blue in color and drop-shaped. Faster than Ballom, but follows a simple movement pattern. It is also easy to defeat with a bomb. |![](https://cdn.wikimg.net/en/strategywiki/images/thumb/8/85/Bomberman_Oneal.png/64px-Bomberman_Oneal.png) |
+| Doll | It has a design similar to a snail or slug. It moves slowly but changes direction more frequently. It poses a mild threat if one is not careful. | ![](https://cdn.wikimg.net/en/strategywiki/images/thumb/f/f0/Bomberman_Doll.png/64px-Bomberman_Doll.png) |
 
 
 # Level analysis
@@ -38,7 +38,26 @@ Characters:
 # Gameplay
 ***
 
+This game, BomberMan, is a 2D puzzle/strategy game with labyrinthine levels filled with enemies and obstacles. The character moves along the X and Y axes, placing bombs to destroy objects, eliminate enemies, or reach a checkpoint to advance to the next level. Some obstacles contain power-ups or nerfs that add variety to the gameplay, such as increasing bomb range, speed boosts, or shields. The challenge lies in strategically placing bombs while avoiding self-damage. Despite numerous versions over the years, the core mechanics and essence of the game have remained the same.
 
+![](https://64.media.tumblr.com/0c6157352feea81d5c215129b650e5ab/tumblr_oginxvFCXl1u8iryno1_500.gif)
+
+### Power-ups:
+
+| **NAMES** | **BASIC INFORMATION** | **Item** |
+|--------------|--------------|--------------|
+| Fire | Increase the bomb blast radius | ![](https://cdn.wikimg.net/en/strategywiki/images/e/e4/Bomberman_Bombs.png) |
+| Bomb Up | Increase the number of bombs that can be set at one time | ![](https://cdn.wikimg.net/en/strategywiki/images/a/aa/Bomberman_Flames.png) |
+| Skate | Increase the movement speed of the player | ![](https://cdn.wikimg.net/en/strategywiki/images/4/40/Bomberman_Speed.png) |
+| Vest | Make the player invincible for a short time | ![](https://cdn.wikimg.net/en/strategywiki/images/0/09/Bomberman_Flamepass.png) |
+
+# Controls
+***
+
+Because it was a very simple game, the controls were also simple. The game was available on MSX, NEC PC-8801, NEC PC-6001, Sharp MZ-700, and FM-7. All of these are types of personal computers, but the controls remained the same.
+
+* Arrow keys → Move the character up, down, left, and right.
+* Spacebar → Place a bomb.
 
 
 
