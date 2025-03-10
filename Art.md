@@ -17,64 +17,60 @@ The visual style of ***Bomberman*** has evolved over the years, but maintains a 
 
 The game uses two-dimensional sprites in a sprite sheet format (*spritesheets*), organized in a way that allows fluid animations. These include characters, explosions, items and visual effects.
 
-### Formato Requerido:
+### · REQUIRED FORMAT:
 
-- **Formato:** PNG con transparencia.
-- **Resolución:** Siempre en potencias de dos (ej. 256x256, 128x128, 64x64) para optimización en motores gráficos.
-- **Organización:** Debe incluir todas las animaciones en un orden lógico.
+- **Format:** PNG with transparency.
+- **Resolution:** Always in powers of two (e.g. 256x256, 128x128, 64x64) for graphics engine optimization.
+- **Organization**: Must include all animations in a logical order.### Elementos Principales en los Spritesheets:
 
-### Elementos Principales en los Spritesheets:
+### · **CHARACTERS (BOMBERMAN AND ENEMIES)**
 
-#### **Personajes (Bomberman y enemigos)**
+- **Movement**: Walking in four directions.
+- **Bomb placement**: Placement animations.
+- **Explosion**: Surprise expressions and elimination effects.
+- **Victory and defeat:** Celebration or fall positions.
 
-- **Movimiento:** Caminata en cuatro direcciones.
-- **Colocación de bomba:** Animaciones de colocación.
-- **Explosión:** Expresiones de sorpresa y efectos de eliminación.
-- **Victoria y derrota:** Posiciones de celebración o caída.
+### · **BOMBS AND EXPLOSIONS**
 
-#### **Bombas y explosiones**
+- **Static bomb:** Represents the bomb before it detonates.
+- **Countdown:** Optional in some versions.
+- **Cross blast:** Visual representation of damage in four directions.
+- **Impact on blocks and enemies:** Variations of the explosion.
 
-- **Bomba estática:** Representa la bomba antes de detonar.
-- **Cuenta regresiva:** Opcional en algunas versiones.
-- **Explosión en cruz:** Representación visual del daño en cuatro direcciones.
-- **Impacto en bloques y enemigos:** Variaciones de la explosión.
+### · **ITEMS AND POWER-UPS**
 
-#### **Ítems y potenciadores**
+- **Bomb Boost:** Allows more bombs to be placed simultaneously.
+- **Increased explosion range:** Extends the affected area.
+- **Speed:** Increases the character's speed.
+- **Other special powers:** Such as bomb traversal, temporary immunity, etc.
 
-- **Aumento de bombas:** Permite colocar más bombas simultáneamente.
-- **Aumento de rango de explosión:** Extiende el área afectada.
-- **Velocidad:** Incrementa la rapidez del personaje.
-- **Otros poderes especiales:** Como atravesar bombas, inmunidad temporal, etc.
+## 3. LEVEL ART (Tileset)
 
-## 3. Arte de Niveles (Tileset)
+The level art in *Bomberman* follows a modular structure with tiles (*tileset*) that repeat in a grid.
 
-El arte de los niveles en *Bomberman* sigue una estructura modular con tiles (*tileset*) que se repiten en una cuadrícula.
+### · REQUIRED FORMAT
+- **Format:** PNG with transparency.
+- **Resolution:** Powers of two (e.g. 256x256, 128x64, 64x64, 32x32).
+- **Organization:** Divided into categories for ease of use in graphics engines.
 
-### Formato Requerido:
+### · TILESET ELEMENTS:
 
-- **Formato:** PNG con transparencia.
-- **Resolución:** Potencias de dos (ej. 256x256, 128x64, 64x64, 32x32).
-- **Organización:** Divididos en categorías para facilitar su uso en motores gráficos.
+1. **Base terrain:** Background on which the playable elements are placed.
+2. **Indestructible blocks:** Create the permanent walls of the level.
+3. **Destructible blocks:** They are eliminated by explosions and can contain items.
+4. **Exit door:** End point of the level, which is unlocked after eliminating the enemies.
+5. **Additional decorations:** Elements that enrich the environment without affecting the gameplay.
 
-### Elementos del Tileset:
-
-1. **Terreno base:** Fondo sobre el cual se colocan los elementos jugables.
-2. **Bloques indestructibles:** Crean los muros permanentes del nivel.
-3. **Bloques destructibles:** Se eliminan con las explosiones y pueden contener ítems.
-4. **Puerta de salida:** Punto final del nivel, que se desbloquea tras eliminar a los enemigos.
-5. **Decoraciones adicionales:** Elementos que enriquecen la ambientación sin afectar la jugabilidad.
-
-### Ejemplo de Distribución en un Tileset (64x64 por tile):
+### · EXAMPLE TILESET LAYOUT (64x64 per tile):
 
 ```
 +--------------------+
-| Tierra | Muro Indestructible | Muro Destructible |
+| Floor| Indestructible Wall | Destructible Wall |
 +--------------------+
-| Puerta  | Potenciador 1 | Potenciador 2 |
+| Door | Power-up 1 | Power-up 2 |
 +--------------------+
 ```
 
 ---
 
-Este documento proporciona una base sólida para entender el arte de *Bomberman* y crear recursos gráficos organizados y optimizados para su implementación en un motor de juego. Si se necesitan referencias visuales o ejemplos específicos, se recomienda consultar bases de datos como *The Spriters Resource* o *OpenGameArt* para obtener inspiración y referencias legales.
 
