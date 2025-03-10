@@ -3,7 +3,7 @@
 
 ## Intro Menu
 
-![](https://github.com/Cadebene/Imagenes/blob/main/Captura%20de%20pantalla%202025-03-10%20113612.png)                                                 
+![](https://github.com/Cadebene/Imagenes/blob/main/Intro%20bomb)                                                 
  _Intro Menu_
 
 This intro menu is so basic but also very well-structured and understandable. First, the name of the game in capital letters, bigger than any other text, written in yellow in a black background. Then the typically "Start" and "Continue" being the first to start a new game and the second one to continue with a previous game started. Under that, the maximum score reached by the player. Finally, the license and the copy rights of the game with the year of the game.
