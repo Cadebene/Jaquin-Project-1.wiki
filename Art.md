@@ -13,6 +13,9 @@ The visual style of ***Bomberman*** has evolved over the years, but maintains a 
 - **Retro and Pixel Art Influences**: In the classic versions (NES, SNES, Game Boy), the game uses pixelated graphics with a limited but effective palette. In modern versions, these elements have been maintained with improvements in resolution and smoothness of animations.
 - **Modular Aesthetics**: Due to its grid-based nature, the stages are designed with repetitive blocks, maintaining a clear and orderly structure.
 
+
+![enemies](https://github.com/helenablanco/fotos/blob/main/enemies%20bomberman.png)
+
 ## SPRITES
 
 The game uses two-dimensional sprites in a sprite sheet format (*spritesheets*), organized in a way that allows fluid animations. These include characters, explosions, items and visual effects.
@@ -30,6 +33,8 @@ The game uses two-dimensional sprites in a sprite sheet format (*spritesheets*),
 - **Explosion**: Surprise expressions and elimination effects.
 - **Victory and defeat:** Celebration or fall positions.
 
+![bomberman and enemies](https://github.com/helenablanco/fotos/blob/main/characters.png)
+
 ### · **BOMBS AND EXPLOSIONS**
 
 - **Static bomb:** Represents the bomb before it detonates.
@@ -43,6 +48,8 @@ The game uses two-dimensional sprites in a sprite sheet format (*spritesheets*),
 - **Increased explosion range:** Extends the affected area.
 - **Speed:** Increases the character's speed.
 - **Other special powers:** Such as bomb traversal, temporary immunity, etc.
+
+![items](https://github.com/helenablanco/fotos/blob/main/items.png)
 
 ## 3. LEVEL ART (Tileset)
 
@@ -70,6 +77,8 @@ The level art in *Bomberman* follows a modular structure with tiles (*tileset*) 
 | Door | Power-up 1 | Power-up 2 |
 +--------------------+
 ```
+![tileset](https://github.com/helenablanco/fotos/blob/main/tileset.png)
+
 
 ---
 
