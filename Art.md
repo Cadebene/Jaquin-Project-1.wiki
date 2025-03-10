@@ -1,7 +1,7 @@
 # ART MOOD
 ***
 
-## ARTISTIC MOOD ANALYSIS
+## ANALYSIS
 
 The visual style of ***Bomberman*** has evolved over the years, but maintains a distinctive graphic identity characterized by a cartoonish, colorful and accessible design. The following is a breakdown of the game's artistic mood:
 
