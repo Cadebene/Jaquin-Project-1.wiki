@@ -17,7 +17,7 @@ The Bomberman storyline stars Bomberman himself, a robot on a mission to defeat 
 ***
 
 ## LEVEL 1:
-![1-1](https://i.ytimg.com/vi/2xErEj86Yd8/maxresdefault.jpg)
+![1-1](https://github.com/helenablanco/fotos/blob/main/level%201.png)
 
 * This is the first level of the original Bomberman. It is a very simple level, with few destructible obstacles and the typical Bomberman structure that is indestructible. Since there are few destructible walls, the exit is easy to find. Additionally, there are very few enemies to defeat. All of this makes it a good level to start with, where you can feel comfortable learning the controls, mastering movement, and learning to fight against the simplest enemies.
 
@@ -27,7 +27,7 @@ The Bomberman storyline stars Bomberman himself, a robot on a mission to defeat 
 
 ## LEVEL 3:
 
-![](https://www.retrogames.cz/games/085/NES_02.gif)
+![](https://github.com/helenablanco/fotos/blob/main/level%203.jpg)
 
 * The third level of the original Bomberman introduces more complex mazes, more enemies, and tighter spaces. It requires the player to use strategic bomb placement and timing to avoid being trapped or overwhelmed. The level challenges the player’s skills with more unpredictable enemies and a greater need for careful planning.
 
